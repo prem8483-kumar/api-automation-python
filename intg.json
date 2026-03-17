@@ -1,0 +1,5 @@
+{
+  "service": {
+    "user_service": "https://petstore.swagger.io"
+  }
+}
